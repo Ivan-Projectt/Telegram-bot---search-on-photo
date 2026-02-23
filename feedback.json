@@ -1,0 +1,18 @@
+[
+  {
+    "user_id": 887252491,
+    "accuracy": 5,
+    "ui": 3,
+    "usefulness": 5,
+    "recommend": 3,
+    "comment": "топ"
+  },
+  {
+    "user_id": 887252491,
+    "accuracy": 5,
+    "ui": 5,
+    "usefulness": 5,
+    "recommend": 5,
+    "comment": "точность определения модели товара"
+  }
+]
